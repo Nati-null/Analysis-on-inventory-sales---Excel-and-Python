@@ -1,159 +1,99 @@
-# Inventory & Sales Analytics: automating a multi-branch Excel report with Python
+# Inventory & Sales Analysis with Excel and Python
 
 ![tests](https://github.com/Nati-null/Analysis-on-inventory-sales---Excel-and-Python/actions/workflows/tests.yml/badge.svg)
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-openpyxl-217346?logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-star%20schema%20%2B%20DAX-F2C811?logo=powerbi&logoColor=black)
 
-A distributor with three branches receives a messy monthly Excel export from each branch.
-Each file has its own layout and language, along with duplicates, typos and missing prices.
-This project replaces the manual copy-and-paste with **one Python command**. That command
-cleans and validates the data, finds where money is stuck in inventory and where sales are
-about to be lost, and produces:
+A hardware distributor with three branches (Lima, Arequipa and Trujillo) gets a sales file in Excel
+from each branch every month. The files don't match: different column names, different date formats,
+some in Spanish, with duplicates and typos. Putting them together by hand takes time, and it still
+doesn't show the important things, like which products are piling up in the warehouse and which
+ones are about to run out.
 
-- an **Excel management report** with live formulas, editable policy levers and a ready-to-send purchase list;
-- a **Power BI star schema** with DAX measures and a report theme.
+This project does that work with Python. It cleans and combines the files, analyzes sales and stock,
+and creates an Excel report that managers can use directly.
+
+> The company (Andes Supply Co.) is fictional and the data is simulated, so the project can be public.
+> The data was built to look and behave like real branch exports, including the messy parts.
 
 ![Pipeline](images/pipeline.png)
 
-> **About the data.** *Andes Supply Co.* is a fictional hardware distributor (Lima, Arequipa, Trujillo).
-> The data is simulated by [`src/generate_raw_data.py`](src/generate_raw_data.py) so that the project
-> can be fully public. It is built to behave like real distributor data: long-tail demand, seasonality,
-> branch growth, price changes, returns. It is also built to be messy in the ways real exports are.
-> The pipeline itself does not know the data is simulated.
+## What I wanted to find out
 
----
+1. How is each branch doing in sales?
+2. Which products bring in most of the money?
+3. How much money is stuck in products that aren't selling?
+4. Which products are about to run out?
 
-## The business questions
+## What I found
 
-1. **How are the branches performing?** Revenue, margin and growth by branch, category and month.
-2. **Which products matter?** ABC-XYZ classification by revenue contribution and demand stability.
-3. **Where is cash tied up in stock that isn't selling?** Overstock and dead stock, valued at cost.
-4. **Which items will run out before the supplier can deliver?** Reorder points, safety stock and a purchase list.
+- **Sales went up 8.9% in 2025, to $4.03 million.** But only about half of that growth came from selling
+  more; the other half came from a 5% price increase in January.
+- **Trujillo is selling less than before.** Its revenue went up, but it sold 3% fewer units. The price increase
+  is hiding the drop. Arequipa is the branch growing fastest.
+- **About 40% of the money in stock ($317K) is in products that are overstocked or not selling.** Keeping
+  that stock costs around $70K a year in storage and tied-up cash.
+- **At the same time, 67 products are about to run out in at least one branch**, and 24 of them are
+  top sellers. Ordering them now costs $113K and avoids losing about $29K in sales.
+- **34 products (about a third of the catalog) bring in 80% of sales.**
+- All three branches have the same problem: too much of some products and too little of others. That
+  suggests orders are placed by habit rather than by the numbers.
 
-## Key findings (2025, stock count 31 Dec 2025)
+## What I recommend
 
-| | |
-|---|---|
-| **$4.03M revenue, +8.9% vs 2024, 34.1% gross margin** | Arequipa grew fastest (+16.7%). Trujillo lagged (+5.5%) and needs a commercial review. |
-| **40% of inventory value ($317K) is excess or dead stock** | Carrying it costs about **$70K a year** (at a 22% holding-cost rate). 63 lines are overstocked and 18 haven't sold in 90+ days. |
-| **67 lines are below their reorder point, 24 of them A-class** | Ordering the suggested quantities ($113K) protects about **$29K of sales** that would otherwise be lost during supplier lead times. |
-| **34 SKUs (34% of the range) generate 80% of revenue** | A items get weekly review; most C items move to larger, less frequent orders. |
-| **The same pattern appears in every branch** | Each branch has ~21 overstocked lines, ~22 lines to reorder and 6 dead-stock lines. This points to a **policy problem**: stock is ordered by habit, not by reorder point. The report gives every SKU-branch line its own reorder point. |
-
-**Recommendation:** run the reorder list this week (A items first), freeze purchasing on overstocked lines
-until they fall below 120 days of supply, and clear dead stock through contractor promotions or a return-to-vendor deal.
-Over the next few months, these steps can release up to $317K of working capital (the full excess at cost) without hurting service.
-
-## Dashboards
-
-![Sales overview](images/dashboard_sales_overview.png)
-
-![Inventory health](images/dashboard_inventory_health.png)
-
-*These previews are rendered with Python from the Power BI data model in [`powerbi/`](powerbi)
-(star schema CSVs, DAX measures and a report theme).*
+1. Order the products on the reorder list this week, starting with the top sellers.
+2. Stop buying the overstocked products until their stock goes down.
+3. Sell off the products that haven't sold in 90 days (with promotions, or by returning them to the supplier).
+4. Use the reorder points from the report to decide when to buy, instead of buying by habit.
+5. Look into why Trujillo is selling fewer units.
 
 ## The Excel report
 
-[`reports/Inventory_Sales_Report.xlsx`](reports/Inventory_Sales_Report.xlsx) is a working model, not a
-data dump. It has **4,800+ formulas and zero formula errors**, checked by recalculating in LibreOffice.
+[`reports/Inventory_Sales_Report.xlsx`](reports/Inventory_Sales_Report.xlsx) has:
 
-| Sheet | What it does |
-|---|---|
-| **Summary** | KPI tiles, key findings, inventory by status and native Excel charts. All KPIs are formulas. |
-| **Assumptions** | Policy levers in yellow: service level, overstock threshold, target cover, dead-stock days, holding cost and ABC/XYZ cut-offs. **Change the service level from 95% to 98% and every safety stock, reorder point, status and suggested order recalculates.** |
-| **Monthly** | Revenue by branch for 24 months, plus total, gross margin and YoY growth. |
-| **Branches** | Branch scorecard (built with `SUMIFS` on the Monthly sheet) and a category scorecard with chart. |
-| **SKU Classes / ABC-XYZ** | Pareto classification with live cumulative-share formulas, a `COUNTIFS`/`SUMIFS` matrix, and a management policy for each class. |
-| **Inventory** | All 303 SKU-branch lines. Safety stock, reorder point, days of supply, status, suggested order (rounded to full packs), excess value and revenue at risk are all formulas. |
-| **Reorder List** | The purchase list, sorted with A items first. Each value links back to the Inventory sheet. |
-| **Data Quality** | Every cleaning rule and how many rows it affected. |
+- **Summary:** main numbers, findings and charts.
+- **Assumptions:** settings you can change, like the service level. If you change one, the whole report recalculates.
+- **Monthly** and **Branches:** sales by month, branch and category.
+- **SKU Classes** and **ABC-XYZ:** which products matter most, and how steady their sales are.
+- **Inventory:** every product in every branch, with its status (reorder, overstock, not selling, or OK).
+- **Reorder List:** what to buy and how much.
+- **Data Quality:** what was cleaned in the data.
 
-Colour code: blue = input, black = formula, green = link to another sheet, yellow = editable lever.
-The Python results and the Excel formula results were cross-checked and agree on all 303 lines.
+All calculations in the report are Excel formulas, not fixed numbers.
 
-## Data cleaning
+## Cleaning the data
 
-The three exports look nothing alike:
-
-| | Lima | Arequipa | Trujillo |
-|---|---|---|---|
-| Column names | English | Spanish (`Fecha`, `Código`, `Cantidad` …) | Mixed (`fecha venta`, `SKU CODE`, `QTY SOLD` …) |
-| Dates | Excel dates | `dd/mm/yyyy` text | Excel dates mixed with ISO text |
-| Prices | Numbers | Text with decimal comma (`"12,50"`) | Numbers |
-| Layout | Header in row 1 | Header in row 1 | Title block above the header, `TOTAL` row below |
-| Sheets | `2024-01` … | `Ene 2024` … | `JAN24` … |
-
-Each branch is described by a small `BranchSpec` (column map, date format, decimal style), and one routine
-handles all of them. **Adding a fourth branch means adding a spec, not new code.** The header row is
-detected automatically.
-
-| Rule | Rows affected | Action |
+| Problem found | Rows | What I did |
 |---|---:|---|
-| SKU with spaces / lower case | 3,443 | Standardised |
-| Missing unit price | 1,108 | Imputed from the SKU / year / customer-type median |
-| Duplicate lines | 888 | Removed |
-| Return lines (negative qty) | 662 | Kept and flagged |
-| Quantity > 25× the SKU's median line (typo) | 160 | Quarantined for review |
-| SKU not in product master (legacy codes) | 122 | Quarantined for mapping |
-| Footer / total rows | 24 | Removed |
+| Product codes with extra spaces or lowercase letters | 3,443 | Fixed them |
+| Missing prices | 1,108 | Filled in with the usual price for that product |
+| Duplicate rows | 888 | Removed them |
+| Returns (negative quantities) | 662 | Kept them, marked as returns |
+| Quantities that look like typos (e.g. 500 instead of 5) | 160 | Set aside for review |
+| Product codes that don't exist in the catalog | 122 | Set aside for review |
+| "TOTAL" rows at the bottom of sheets | 24 | Removed them |
 
-Rows are never dropped silently. Out of 114,043 rows read, 112,849 are in the clean dataset, and every
-removed row is either a logged duplicate/footer or sits in `data/processed/exceptions.csv`.
+Rows that were set aside are saved in `data/processed/exceptions.csv`, so nothing gets lost.
 
-## Method
+## How the stock analysis works
 
-- **Demand:** average and standard deviation of daily units over the last 90 days, per SKU and branch.
-- **Safety stock** = z × σ<sub>daily</sub> × √(lead time), with z = `NORMSINV(service level)` (1.645 at 95%).
-- **Reorder point** = average daily demand × lead time + safety stock.
-- **Status** (applied in this order): *Dead stock* means stock on hand with no sale in 90 days.
-  *Reorder now* means on hand + on order is below the reorder point. *Overstock* means more than 120 days of supply.
-- **Suggested order** = (reorder point + 45 days of demand) − inventory position, rounded up to full packs.
-- **Revenue at risk** = the days within the lead time that would have no stock × daily demand × average selling price.
-- **ABC** uses cumulative share of 12-month revenue (80% / 95%). **XYZ** uses the coefficient of variation of monthly units (0.5 / 1.0).
+- **Reorder point:** the stock level at which you should place an order. It's the expected sales during
+  the supplier's delivery time, plus a safety margin for slower or busier weeks.
+- **Overstock:** more than 120 days' worth of stock.
+- **Not selling (dead stock):** no sales in the last 90 days.
+- **ABC:** A products bring in 80% of sales, B the next 15%, and C the last 5%.
+- **XYZ:** X products sell steadily, Y products vary, and Z products are unpredictable.
 
-## Repository structure
+## Power BI
 
-```
-├── run_pipeline.py              # one command runs everything
-├── src/
-│   ├── config.py                # every business assumption in one place
-│   ├── generate_raw_data.py     # simulated, deliberately messy branch exports
-│   ├── etl.py                   # read, standardise, validate, log, quarantine
-│   ├── analysis.py              # KPIs, ABC-XYZ, safety stock, reorder points
-│   ├── excel_report.py          # formula-driven Excel report (openpyxl)
-│   ├── powerbi_export.py        # star schema for Power BI
-│   └── charts.py                # dashboard previews
-├── data/
-│   ├── raw/                     # 3 branch workbooks (72 sheets), product master, stock count
-│   └── processed/               # clean outputs, exceptions, data-quality log, findings.json
-├── reports/Inventory_Sales_Report.xlsx
-├── powerbi/
-│   ├── data/                    # fact_sales, fact_inventory, dim_product, dim_branch, dim_date
-│   ├── measures.dax             # 21 DAX measures (YoY, rolling 3M, turnover, excess %, ...)
-│   └── AndesSupply_theme.json
-├── images/                      # dashboard previews used in this README
-└── tests/test_pipeline.py       # cleaning rules and reorder math
-```
+The cleaned data is exported to [`powerbi/`](powerbi) as tables ready to load into Power BI, along with
+DAX measures and a color theme. The Power BI dashboard is in progress.
 
-## Run it
+## How to run it
 
 ```bash
 pip install -r requirements.txt
-python run_pipeline.py           # about 10 seconds
-python run_pipeline.py --regen   # regenerate the simulated raw data first
-pytest -q
+python run_pipeline.py
 ```
 
 ## Tools
 
-Python (pandas, NumPy, openpyxl, XlsxWriter, matplotlib), Excel (`SUMIFS`, `COUNTIFS`, `INDEX/MATCH`,
-`NORMSINV`, conditional formatting, tables, native charts), Power BI (star schema, DAX time intelligence),
-pytest, and GitHub Actions.
-
-## Next steps
-
-- Use a demand forecast (e.g. seasonal exponential smoothing) instead of the 90-day average for seasonal categories such as Paint and Garden.
-- Add economic order quantity (EOQ), so that order size balances ordering cost against holding cost.
-- Schedule the pipeline monthly and publish the Power BI report to the Power BI Service with scheduled refresh.
+Python (pandas, openpyxl), Excel, Power BI (data model and DAX), pytest

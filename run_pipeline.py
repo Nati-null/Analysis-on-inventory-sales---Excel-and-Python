@@ -86,8 +86,8 @@ def main() -> None:
     model = powerbi_export.build_model(sales, data["products"], abc, health)
     powerbi_export.export(model, data["quality_log"])
 
-    print("[5/5] Rendering dashboard previews ...")
-    charts.build_all(monthly, scorecard, categories, abc, health, findings)
+    print("[5/5] Drawing the pipeline diagram ...")
+    charts.build_all()
 
     print(f"Done in {time.time() - t0:.0f}s.")
     for line in findings_text(findings):
