@@ -1,0 +1,23 @@
+{
+  "revenue_2025": 4034176.59,
+  "revenue_growth": 0.0887,
+  "gross_margin_2025": 0.3405,
+  "inventory_value": 783202.38,
+  "excess_value": 317146.2633,
+  "excess_share": 0.4049,
+  "holding_cost_excess": 69772.1779,
+  "dead_stock_value": 29519.57,
+  "reorder_lines": 67.0,
+  "reorder_cost": 113390.26,
+  "revenue_at_risk": 29324.5085,
+  "overstock_lines": 63.0,
+  "dead_lines": 18.0,
+  "a_sku_count": 34.0,
+  "a_sku_share_of_skus": 0.3366,
+  "a_revenue_share": 0.803,
+  "a_reorder_lines": 24.0,
+  "fastest_branch": "Arequipa",
+  "fastest_growth": 0.1665,
+  "slowest_branch": "Trujillo",
+  "slowest_growth": 0.0552
+}

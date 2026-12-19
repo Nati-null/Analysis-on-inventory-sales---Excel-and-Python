@@ -1,0 +1,102 @@
+sku,description,category,supplier,origin,unit_cost,list_price,lead_time_days,pack_size,revenue_12m,abc,xyz,abc_xyz,demand_cv
+PT-1007,Cordless Drill 18V,Power Tools,Boschner Import,Import,112.21,165.24,37,12,55644.92,A,X,AX,0.203
+PT-1014,Angle Grinder 4.5in,Power Tools,Makisa Import,Import,107.46,141.71,39,12,255849.33,A,Y,AY,0.538
+PT-1021,Circular Saw 7.25in,Power Tools,Boschner Import,Import,96.5,161.05,39,1,2441.79,C,Y,CY,0.739
+PT-1028,Impact Driver 20V,Power Tools,Makisa Import,Import,60.0,86.36,32,12,31399.92,B,Y,BY,0.708
+PT-1035,Jigsaw Variable Speed,Power Tools,Boschner Import,Import,75.2,127.3,39,1,30196.75,B,Y,BY,0.82
+PT-1042,Rotary Hammer SDS,Power Tools,Makisa Import,Import,36.01,55.2,47,1,45875.6,A,Y,AY,0.53
+PT-1049,Random Orbit Sander,Power Tools,Boschner Import,Import,116.8,184.02,31,10,28240.92,B,X,BX,0.312
+PT-1056,Heat Gun 1500W,Power Tools,Makisa Import,Import,39.67,71.26,37,12,3714.16,C,Y,CY,0.585
+PT-1063,Bench Grinder 6in,Power Tools,Boschner Import,Import,122.57,166.71,36,1,65937.06,A,X,AX,0.257
+PT-1070,Oscillating Multi-Tool,Power Tools,Makisa Import,Import,28.45,38.21,44,10,212530.92,A,X,AX,0.228
+PT-1077,Cordless Battery 4Ah,Power Tools,Boschner Import,Import,86.88,155.84,37,1,6348.85,C,X,CX,0.374
+PT-1084,Battery Charger Fast,Power Tools,Makisa Import,Import,49.44,73.57,45,1,65260.8,A,Y,AY,0.877
+HT-1007,Claw Hammer 16oz,Hand Tools,Stanworth Import,Import,3.89,5.8,35,1,6147.33,C,X,CX,0.214
+HT-1014,Screwdriver Set 6pc,Hand Tools,Tramontina Local,Local,18.49,27.21,5,10,29155.34,B,Z,BZ,1.206
+HT-1021,Adjustable Wrench 10in,Hand Tools,Stanworth Import,Import,21.02,29.68,44,10,4733.97,C,X,CX,0.34
+HT-1028,Pliers Combo 3pc,Hand Tools,Tramontina Local,Local,27.66,40.03,11,1,15894.36,B,X,BX,0.179
+HT-1035,Tape Measure 5m,Hand Tools,Stanworth Import,Import,21.1,28.21,46,1,104693.2,A,X,AX,0.13
+HT-1042,Utility Knife,Hand Tools,Tramontina Local,Local,2.45,4.09,10,6,17001.94,B,X,BX,0.185
+HT-1049,Hex Key Set,Hand Tools,Stanworth Import,Import,18.07,30.1,40,1,163349.18,A,X,AX,0.226
+HT-1056,Spirit Level 24in,Hand Tools,Tramontina Local,Local,15.23,20.37,5,1,76259.52,A,X,AX,0.287
+HT-1063,Hacksaw Frame,Hand Tools,Stanworth Import,Import,18.2,27.1,46,6,33937.82,A,X,AX,0.195
+HT-1070,Socket Set 40pc,Hand Tools,Tramontina Local,Local,22.65,35.73,8,6,209619.68,A,Y,AY,0.848
+HT-1077,Chisel Set 4pc,Hand Tools,Stanworth Import,Import,14.07,19.82,41,1,28806.76,B,X,BX,0.118
+HT-1084,Pipe Wrench 14in,Hand Tools,Tramontina Local,Local,10.2,13.96,6,1,43119.37,A,X,AX,0.3
+HT-1091,Wire Stripper,Hand Tools,Stanworth Import,Import,33.41,46.01,46,1,16182.46,B,X,BX,0.405
+HT-1098,Rubber Mallet,Hand Tools,Tramontina Local,Local,6.38,8.95,7,6,11269.6,C,X,CX,0.28
+EL-1007,Copper Wire 2.5mm 100m,Electrical,Schnell Import,Import,9.07,15.12,49,6,5887.85,C,X,CX,0.307
+EL-1014,Copper Wire 4mm 100m,Electrical,Indeco Local,Local,4.8,8.1,6,1,35420.0,A,Z,AZ,1.248
+EL-1021,Circuit Breaker 20A,Electrical,Schnell Import,Import,1.25,1.65,44,10,1321.89,C,X,CX,0.226
+EL-1028,Circuit Breaker 32A,Electrical,Indeco Local,Local,7.57,10.19,11,6,33743.58,B,X,BX,0.14
+EL-1035,LED Bulb 9W,Electrical,Schnell Import,Import,1.75,2.82,38,1,5623.74,C,X,CX,0.161
+EL-1042,LED Bulb 12W,Electrical,Indeco Local,Local,5.18,7.29,9,6,47472.24,A,X,AX,0.228
+EL-1049,LED Panel 60x60,Electrical,Schnell Import,Import,5.11,6.73,35,1,29562.53,B,X,BX,0.371
+EL-1056,Wall Switch Single,Electrical,Indeco Local,Local,46.32,81.11,7,10,329587.83,A,X,AX,0.326
+EL-1063,Wall Socket Double,Electrical,Schnell Import,Import,2.52,4.52,33,10,24660.1,B,Y,BY,0.579
+EL-1070,Extension Cord 5m,Electrical,Indeco Local,Local,19.86,29.35,9,1,2503.72,C,X,CX,0.351
+EL-1077,Electrical Tape,Electrical,Schnell Import,Import,1.28,2.24,30,1,6150.84,C,X,CX,0.424
+EL-1084,Junction Box,Electrical,Indeco Local,Local,2.46,3.47,10,6,1081.53,C,Y,CY,0.743
+EL-1091,Conduit PVC 3/4in,Electrical,Schnell Import,Import,1.82,3.12,28,10,3911.39,C,X,CX,0.172
+EL-1098,Distribution Board 8W,Electrical,Indeco Local,Local,20.19,29.67,6,6,127562.35,A,X,AX,0.324
+EL-1105,Motion Sensor Light,Electrical,Schnell Import,Import,10.67,16.92,41,1,27504.58,B,X,BX,0.397
+EL-1112,Cable Ties 100pc,Electrical,Indeco Local,Local,6.49,8.42,5,1,4675.48,C,X,CX,0.227
+PL-1007,PVC Pipe 1/2in 5m,Plumbing,Rotoplus Local,Local,3.29,4.4,9,1,2594.14,C,X,CX,0.131
+PL-1014,PVC Pipe 1in 5m,Plumbing,Pavco Local,Local,12.33,16.64,6,12,15451.1,B,X,BX,0.212
+PL-1021,PVC Elbow 1/2in,Plumbing,Rotoplus Local,Local,11.27,16.09,8,6,3147.03,C,X,CX,0.247
+PL-1028,PVC Tee 1/2in,Plumbing,Pavco Local,Local,0.5,0.9,7,1,1514.4,C,Y,CY,0.535
+PL-1035,Ball Valve 1/2in,Plumbing,Rotoplus Local,Local,34.69,45.58,6,1,37139.03,A,X,AX,0.369
+PL-1042,Ball Valve 1in,Plumbing,Pavco Local,Local,5.69,10.09,5,6,53158.8,A,X,AX,0.134
+PL-1049,Teflon Tape,Plumbing,Rotoplus Local,Local,6.63,9.23,11,1,17146.66,B,Y,BY,0.742
+PL-1056,PVC Cement 250ml,Plumbing,Pavco Local,Local,8.0,11.78,6,1,394.35,C,Y,CY,0.841
+PL-1063,Kitchen Faucet,Plumbing,Rotoplus Local,Local,32.76,57.08,8,1,32681.78,B,Y,BY,0.516
+PL-1070,Shower Head,Plumbing,Pavco Local,Local,10.56,13.99,9,10,16588.34,B,X,BX,0.166
+PL-1077,Toilet Fill Valve,Plumbing,Rotoplus Local,Local,2.15,3.42,9,10,13265.48,B,X,BX,0.168
+PL-1084,Flexible Hose 40cm,Plumbing,Pavco Local,Local,32.01,42.38,8,12,147026.22,A,X,AX,0.271
+PL-1091,Water Pump 0.5HP,Plumbing,Rotoplus Local,Local,2.03,2.63,5,6,479.42,C,X,CX,0.233
+PL-1098,Water Tank Float,Plumbing,Pavco Local,Local,3.2,5.43,7,10,4252.35,C,X,CX,0.101
+PC-1007,Latex Paint White 1gal,Paint & Coatings,Vencedor Local,Local,4.11,7.33,9,1,16919.8,B,X,BX,0.461
+PC-1014,Latex Paint White 5gal,Paint & Coatings,CPP Paints Local,Local,11.88,16.48,11,12,2597.96,C,X,CX,0.333
+PC-1021,Enamel Paint 1gal,Paint & Coatings,Vencedor Local,Local,3.02,3.92,6,1,53673.99,A,X,AX,0.281
+PC-1028,Primer Sealer 1gal,Paint & Coatings,CPP Paints Local,Local,66.87,116.31,4,10,57147.13,A,X,AX,0.318
+PC-1035,Wood Varnish 1L,Paint & Coatings,Vencedor Local,Local,44.09,76.74,4,6,79734.24,A,X,AX,0.284
+PC-1042,Paint Roller 9in,Paint & Coatings,CPP Paints Local,Local,4.39,7.29,6,6,5305.94,C,X,CX,0.42
+PC-1049,Brush Set 3pc,Paint & Coatings,Vencedor Local,Local,7.01,9.24,9,10,35189.09,A,X,AX,0.184
+PC-1056,Masking Tape 2in,Paint & Coatings,CPP Paints Local,Local,3.31,5.86,11,1,41997.3,A,X,AX,0.476
+PC-1063,Paint Thinner 1L,Paint & Coatings,Vencedor Local,Local,1.95,3.31,11,1,10736.78,C,X,CX,0.206
+PC-1070,Spray Paint Black,Paint & Coatings,CPP Paints Local,Local,2.68,4.17,9,12,11661.17,C,X,CX,0.213
+PC-1077,Waterproofing 5gal,Paint & Coatings,Vencedor Local,Local,3.17,4.47,11,10,12832.09,B,X,BX,0.164
+PC-1084,Wall Putty 25kg,Paint & Coatings,CPP Paints Local,Local,71.09,106.93,7,1,12274.1,C,X,CX,0.343
+FA-1007,Wood Screws 1.5in 100pc,Fasteners,Fastco Import,Import,0.76,1.04,34,1,3705.6,C,X,CX,0.125
+FA-1014,Drywall Screws 100pc,Fasteners,Precor Local,Local,5.33,7.09,6,6,8449.33,C,X,CX,0.157
+FA-1021,Concrete Anchors 50pc,Fasteners,Fastco Import,Import,4.81,7.44,37,1,17746.18,B,X,BX,0.114
+FA-1028,Hex Bolts M10 25pc,Fasteners,Precor Local,Local,6.29,10.22,4,10,46051.91,A,X,AX,0.254
+FA-1035,Nuts M10 50pc,Fasteners,Fastco Import,Import,1.1,1.46,40,12,1176.79,C,X,CX,0.34
+FA-1042,Washers M10 100pc,Fasteners,Precor Local,Local,2.25,3.16,5,1,6108.31,C,X,CX,0.134
+FA-1049,Nails 2in 1kg,Fasteners,Fastco Import,Import,3.8,6.79,39,1,66319.68,A,X,AX,0.105
+FA-1056,Nails 3in 1kg,Fasteners,Precor Local,Local,11.21,14.48,8,6,5858.95,C,X,CX,0.194
+FA-1063,Rivets 100pc,Fasteners,Fastco Import,Import,4.72,6.25,43,1,3679.56,C,X,CX,0.304
+FA-1070,Hinges 3in Pair,Fasteners,Precor Local,Local,1.87,3.36,5,6,10155.55,C,X,CX,0.112
+FA-1077,Wall Plugs 100pc,Fasteners,Fastco Import,Import,8.82,14.83,37,1,41664.71,A,X,AX,0.148
+FA-1084,Threaded Rod M8,Fasteners,Precor Local,Local,7.5,9.66,9,1,12812.07,B,X,BX,0.22
+SF-1007,Safety Helmet,Safety,Segusa Local,Local,26.76,44.84,7,1,139103.44,A,X,AX,0.093
+SF-1014,Safety Glasses,Safety,3Mark Import,Import,9.37,14.63,48,12,28023.21,B,Y,BY,0.731
+SF-1021,Work Gloves Leather,Safety,Segusa Local,Local,13.15,19.19,4,1,45239.03,A,X,AX,0.292
+SF-1028,Nitrile Gloves 100pc,Safety,3Mark Import,Import,6.22,9.87,49,12,22627.89,B,X,BX,0.333
+SF-1035,Hearing Protectors,Safety,Segusa Local,Local,7.93,10.97,6,1,225829.38,A,X,AX,0.275
+SF-1042,Dust Mask N95 10pc,Safety,3Mark Import,Import,19.42,32.8,49,1,19005.84,B,X,BX,0.241
+SF-1049,Safety Boots,Safety,Segusa Local,Local,1.65,2.57,6,1,595.36,C,X,CX,0.374
+SF-1056,Reflective Vest,Safety,3Mark Import,Import,31.21,44.05,48,1,179205.8,A,X,AX,0.106
+SF-1063,Safety Harness,Safety,Segusa Local,Local,46.89,63.2,5,1,20056.5,B,X,BX,0.209
+SF-1070,First Aid Kit,Safety,3Mark Import,Import,2.68,3.56,39,1,10549.92,C,X,CX,0.35
+SF-1077,Fire Extinguisher 6kg,Safety,Segusa Local,Local,1.82,2.46,10,1,34316.26,A,X,AX,0.123
+GD-1007,Garden Hose 25m,Garden,Agrolife Local,Local,29.2,46.83,10,1,2531.34,C,Y,CY,0.623
+GD-1014,Hose Nozzle,Garden,Truper Import,Import,11.06,16.66,44,12,3383.34,C,X,CX,0.397
+GD-1021,Pruning Shears,Garden,Agrolife Local,Local,96.44,125.25,7,1,5034.21,C,Y,CY,0.577
+GD-1028,Shovel Round,Garden,Truper Import,Import,8.85,12.25,42,6,5736.91,C,X,CX,0.488
+GD-1035,Wheelbarrow 90L,Garden,Agrolife Local,Local,18.57,24.16,4,1,27424.82,B,Y,BY,0.565
+GD-1042,Garden Rake,Garden,Truper Import,Import,27.46,36.29,30,12,47765.8,A,Y,AY,0.898
+GD-1049,Sprinkler Rotary,Garden,Agrolife Local,Local,3.45,6.09,9,1,13656.91,B,X,BX,0.327
+GD-1056,Lawn Mower Electric,Garden,Truper Import,Import,69.67,121.72,33,12,5960.97,C,Y,CY,0.816
+GD-1063,Weed Trimmer,Garden,Agrolife Local,Local,62.48,104.01,9,6,2450.65,C,Z,CZ,1.096
+GD-1070,Planter Pot Large,Garden,Truper Import,Import,71.41,95.33,46,6,36760.48,A,X,AX,0.313

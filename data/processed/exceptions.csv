@@ -1,0 +1,283 @@
+branch,date,sku,description,qty,unit_price,customer_type,invoice,source_sheet,reason
+Lima,2024-01-01,EL-1063,Wall Socket Double,1000,4.52,Retail,FLIM-137198,2024-01,Quantity outlier
+Lima,2024-01-24,EL-1014,Copper Wire 4mm 100m,2000,8.1,Retail,FLIM-138558,2024-01,Quantity outlier
+Lima,2024-02-07,PC-1028,Primer Sealer 1gal,100,107.01,Contractor,FLIM-139390,2024-02,Quantity outlier
+Lima,2024-02-23,EL-1091,Conduit PVC 3/4in,300,3.12,Retail,FLIM-140302,2024-02,Quantity outlier
+Lima,2024-02-26,EL-1063,Wall Socket Double,800,4.52,Retail,FLIM-140437,2024-02,Quantity outlier
+Lima,2024-03-18,FA-1070,Hinges 3in Pair,200,3.09,Contractor,FLIM-141692,2024-03,Quantity outlier
+Lima,2024-04-05,HT-1028,Pliers Combo 3pc,100,40.03,Retail,FLIM-142756,2024-04,Quantity outlier
+Lima,2024-04-23,EL-1098,Distribution Board 8W,700,29.67,Retail,FLIM-143751,2024-04,Quantity outlier
+Lima,2024-04-27,PL-1077,Toilet Fill Valve,400,3.15,Contractor,FLIM-144045,2024-04,Quantity outlier
+Lima,2024-05-14,FA-1035,Nuts M10 50pc,100,1.34,Contractor,FLIM-144997,2024-05,Quantity outlier
+Lima,2024-05-15,HT-1084,Pipe Wrench 14in,200,13.96,Retail,FLIM-145089,2024-05,Quantity outlier
+Lima,2024-05-22,EL-1028,Circuit Breaker 32A,300,9.37,Contractor,FLIM-145472,2024-05,Quantity outlier
+Lima,2024-06-15,FA-1063,Rivets 100pc,100,6.25,Retail,FLIM-146883,2024-06,Quantity outlier
+Lima,2024-07-04,PC-1028,Primer Sealer 1gal,100,107.01,Contractor,FLIM-147966,2024-07,Quantity outlier
+Lima,2024-07-27,EL-1063,Wall Socket Double,200,4.52,Retail,FLIM-149311,2024-07,Quantity outlier
+Lima,2024-07-31,HT-1070,Socket Set 40pc,200,35.73,Retail,FLIM-149541,2024-07,Quantity outlier
+Lima,2024-08-02,PC-1056,Masking Tape 2in,1600,5.86,Retail,FLIM-149691,2024-08,Quantity outlier
+Lima,2024-08-03,EL-1077,Electrical Tape,300,2.24,Retail,FLIM-149725,2024-08,Quantity outlier
+Lima,2024-08-14,PC-1014,Latex Paint White 5gal,100,15.16,Contractor,FLIM-150367,2024-08,Quantity outlier
+Lima,2024-09-14,HT-1014,Screwdriver Set 6pc,300,27.21,Retail,FLIM-152201,2024-09,Quantity outlier
+Lima,2024-09-28,HT-1042,Utility Knife,800,4.09,Retail,FLIM-153044,2024-09,Quantity outlier
+Lima,2024-10-12,GD-1049,Sprinkler Rotary,200,5.6,Contractor,FLIM-153875,2024-10,Quantity outlier
+Lima,2024-10-19,FA-1028,Hex Bolts M10 25pc,200,10.22,Retail,FLIM-154289,2024-10,Quantity outlier
+Lima,2024-10-25,PC-1056,Masking Tape 2in,1600,5.86,Retail,FLIM-154667,2024-10,Quantity outlier
+Lima,2024-11-02,PC-1021,Enamel Paint 1gal,900,3.92,Retail,FLIM-155156,2024-11,Quantity outlier
+Lima,2024-11-26,PT-1084,Battery Charger Fast,200,67.68,Contractor,FLIM-156606,2024-11,Quantity outlier
+Lima,2024-12-06,GD-1049,Sprinkler Rotary,300,5.6,Contractor,FLIM-157211,2024-12,Quantity outlier
+Lima,2024-12-06,HT-1035,Tape Measure 5m,400,28.21,Retail,FLIM-157216,2024-12,Quantity outlier
+Lima,2024-12-10,FA-1056,Nails 3in 1kg,100,14.48,Retail,FLIM-157421,2024-12,Quantity outlier
+Lima,2024-12-11,PT-1014,Angle Grinder 4.5in,900,141.71,Retail,FLIM-157526,2024-12,Quantity outlier
+Lima,2024-12-16,PL-1014,PVC Pipe 1in 5m,100,16.64,Retail,FLIM-157802,2024-12,Quantity outlier
+Lima,2024-12-16,SF-1049,Safety Boots,100,2.36,Contractor,FLIM-157819,2024-12,Quantity outlier
+Lima,2024-12-30,EL-1056,Wall Switch Single,300,74.62,Contractor,FLIM-158607,2024-12,Quantity outlier
+Lima,2025-01-04,PC-1070,Spray Paint Black,600,4.03,Contractor,FLIM-158990,2025-01,Quantity outlier
+Lima,2025-02-17,PC-1035,Wood Varnish 1L,100,80.58,Retail,FLIM-161492,2025-02,Quantity outlier
+Lima,2025-03-01,FA-1028,Hex Bolts M10 25pc,500,10.73,Retail,FLIM-162212,2025-03,Quantity outlier
+Lima,2025-03-13,SF-1014,Safety Glasses,200,15.36,Retail,FLIM-162943,2025-03,Quantity outlier
+Lima,2025-03-27,PL-1049,Teflon Tape,700,9.69,Retail,FLIM-163759,2025-03,Quantity outlier
+Lima,2025-04-09,PL-1028,PVC Tee 1/2in,200,0.87,Contractor,FLIM-164534,2025-04,Quantity outlier
+Lima,2025-04-26,EL-1084,Junction Box,100,3.64,Retail,FLIM-165540,2025-04,Quantity outlier
+Lima,2025-06-30,EL-1028,Circuit Breaker 32A,500,10.7,Retail,FLIM-169336,2025-06,Quantity outlier
+Lima,2025-07-07,SF-1042,Dust Mask N95 10pc,100,34.44,Retail,FLIM-169793,2025-07,Quantity outlier
+Lima,2025-07-09,EL-1035,LED Bulb 9W,500,2.96,Retail,FLIM-169866,2025-07,Quantity outlier
+Lima,2025-07-23,EL-1007,Copper Wire 2.5mm 100m,100,15.88,Retail,FLIM-170678,2025-07,Quantity outlier
+Lima,2025-08-05,EL-1091,Conduit PVC 3/4in,300,3.01,Contractor,FLIM-171449,2025-08,Quantity outlier
+Lima,2025-09-05,HT-1084,Pipe Wrench 14in,800,13.49,Contractor,FLIM-173391,2025-09,Quantity outlier
+Lima,2025-09-29,HT-1063,Hacksaw Frame,100,28.46,Retail,FLIM-174698,2025-09,Quantity outlier
+Lima,2025-10-04,EL-1105,Motion Sensor Light,100,17.77,Retail,FLIM-175021,2025-10,Quantity outlier
+Lima,2025-10-07,FA-1014,Drywall Screws 100pc,200,6.85,Contractor,FLIM-175153,2025-10,Quantity outlier
+Lima,2025-10-14,FA-1084,Threaded Rod M8,600,10.14,Retail,FLIM-175564,2025-10,Quantity outlier
+Lima,2025-10-15,FA-1035,Nuts M10 50pc,100,1.53,Retail,FLIM-175626,2025-10,Quantity outlier
+Lima,2025-10-17,PC-1070,Spray Paint Black,200,4.03,Contractor,FLIM-175796,2025-10,Quantity outlier
+Lima,2025-10-25,FA-1028,Hex Bolts M10 25pc,1300,10.73,Retail,FLIM-176233,2025-10,Quantity outlier
+Lima,2025-11-11,PL-1077,Toilet Fill Valve,700,3.3,Contractor,FLIM-177192,2025-11,Quantity outlier
+Lima,2025-11-12,GD-1070,Planter Pot Large,200,92.09,Contractor,FLIM-177231,2025-11,Quantity outlier
+Lima,2025-11-12,PL-1077,Toilet Fill Valve,500,3.3,Contractor,FLIM-177256,2025-11,Quantity outlier
+Lima,2025-11-14,PL-1070,Shower Head,100,13.51,Contractor,FLIM-177394,2025-11,Quantity outlier
+Lima,2025-12-15,PT-1063,Bench Grinder 6in,200,175.05,Retail,FLIM-179151,2025-12,Quantity outlier
+Lima,2025-12-16,HT-1056,Spirit Level 24in,600,21.39,Retail,FLIM-179195,2025-12,Quantity outlier
+Arequipa,2024-02-19,SF-1021,Work Gloves Leather,400,17.65,Contractor,FARE-102437,Feb 2024,Quantity outlier
+Arequipa,2024-03-25,HT-1014,Screwdriver Set 6pc,200,25.03,Contractor,FARE-104135,Mar 2024,Quantity outlier
+Arequipa,2024-03-29,PC-1063,Paint Thinner 1L,200,3.31,Retail,FARE-104385,Mar 2024,Quantity outlier
+Arequipa,2024-03-29,SF-1028,Nitrile Gloves 100pc,100,,Retail,FARE-104401,Mar 2024,Quantity outlier
+Arequipa,2024-04-09,SF-1056,Reflective Vest,500,44.05,Retail,FARE-104933,Abr 2024,Quantity outlier
+Arequipa,2024-04-24,GD-1070,Planter Pot Large,100,95.33,Retail,FARE-105660,Abr 2024,Quantity outlier
+Arequipa,2024-05-06,FA-1042,Washers M10 100pc,100,3.16,Retail,FARE-106254,May 2024,Quantity outlier
+Arequipa,2024-05-15,FA-1063,Rivets 100pc,100,6.25,Retail,FARE-106725,May 2024,Quantity outlier
+Arequipa,2024-05-16,SF-1007,Safety Helmet,100,44.84,Retail,FARE-106815,May 2024,Quantity outlier
+Arequipa,2024-05-25,PC-1056,Masking Tape 2in,400,5.39,Contractor,FARE-107272,May 2024,Quantity outlier
+Arequipa,2024-05-31,HT-1049,Hex Key Set,300,30.1,Retail,FARE-107555,May 2024,Quantity outlier
+Arequipa,2024-06-05,FA-1049,Nails 2in 1kg,1100,6.79,Retail,FARE-107781,Jun 2024,Quantity outlier
+Arequipa,2024-06-05,PL-1028,PVC Tee 1/2in,100,0.83,Contractor,FARE-107802,Jun 2024,Quantity outlier
+Arequipa,2024-06-29,PC-1049,Brush Set 3pc,200,9.24,Retail,FARE-108989,Jun 2024,Quantity outlier
+Arequipa,2024-07-13,EL-1028,Circuit Breaker 32A,100,10.19,Retail,FARE-109639,Jul 2024,Quantity outlier
+Arequipa,2024-08-02,HT-1077,Chisel Set 4pc,300,19.82,Retail,FARE-110625,Ago 2024,Quantity outlier
+Arequipa,2024-08-19,PT-1070,Oscillating Multi-Tool,500,35.15,Contractor,FARE-111471,Ago 2024,Quantity outlier
+Arequipa,2024-09-07,PC-1063,Paint Thinner 1L,200,3.05,Contractor,FARE-112471,Sep 2024,Quantity outlier
+Arequipa,2024-09-30,PC-1042,Paint Roller 9in,100,7.29,Retail,FARE-113587,Sep 2024,Quantity outlier
+Arequipa,2024-10-14,SF-1035,Hearing Protectors,3000,10.09,Contractor,FARE-114335,Oct 2024,Quantity outlier
+Arequipa,2024-10-31,FA-1049,Nails 2in 1kg,600,6.25,Contractor,FARE-115223,Oct 2024,Quantity outlier
+Arequipa,2024-11-02,EL-1105,Motion Sensor Light,600,16.92,Retail,FARE-115333,Nov 2024,Quantity outlier
+Arequipa,2025-01-09,HT-1042,Utility Knife,300,3.95,Contractor,FARE-118883,Ene 2025,Quantity outlier
+Arequipa,2025-02-13,EL-1098,Distribution Board 8W,500,28.66,Contractor,FARE-120635,Feb 2025,Quantity outlier
+Arequipa,2025-03-08,HT-1063,Hacksaw Frame,300,28.46,Retail,FARE-121854,Mar 2025,Quantity outlier
+Arequipa,2025-03-14,PC-1049,Brush Set 3pc,300,9.7,Retail,FARE-122152,Mar 2025,Quantity outlier
+Arequipa,2025-04-05,PC-1035,Wood Varnish 1L,100,80.58,Retail,FARE-123286,Abr 2025,Quantity outlier
+Arequipa,2025-04-23,HT-1098,Rubber Mallet,200,8.65,Contractor,FARE-124222,Abr 2025,Quantity outlier
+Arequipa,2025-04-26,PT-1014,Angle Grinder 4.5in,700,148.8,Retail,FARE-124433,Abr 2025,Quantity outlier
+Arequipa,2025-04-30,FA-1028,Hex Bolts M10 25pc,300,9.87,Contractor,FARE-124583,Abr 2025,Quantity outlier
+Arequipa,2025-05-16,PC-1063,Paint Thinner 1L,400,3.48,Retail,FARE-125465,May 2025,Quantity outlier
+Arequipa,2025-06-06,EL-1014,Copper Wire 4mm 100m,100,7.82,Contractor,FARE-126520,Jun 2025,Quantity outlier
+Arequipa,2025-06-10,GD-1049,Sprinkler Rotary,100,6.39,Retail,FARE-126719,Jun 2025,Quantity outlier
+Arequipa,2025-06-10,PT-1084,Battery Charger Fast,600,77.25,Retail,FARE-126752,Jun 2025,Quantity outlier
+Arequipa,2025-06-13,SF-1014,Safety Glasses,300,14.13,Contractor,FARE-126946,Jun 2025,Quantity outlier
+Arequipa,2025-06-18,HT-1049,Hex Key Set,500,29.08,Contractor,FARE-127162,Jun 2025,Quantity outlier
+Arequipa,2025-07-01,EL-1063,Wall Socket Double,80,4.75,Retail,FARE-127824,Jul 2025,Quantity outlier
+Arequipa,2025-07-03,EL-1063,Wall Socket Double,82,4.75,Retail,FARE-127943,Jul 2025,Quantity outlier
+Arequipa,2025-07-05,EL-1063,Wall Socket Double,81,4.75,Retail,FARE-128058,Jul 2025,Quantity outlier
+Arequipa,2025-07-07,EL-1063,Wall Socket Double,80,4.75,Retail,FARE-128115,Jul 2025,Quantity outlier
+Arequipa,2025-07-09,EL-1063,Wall Socket Double,77,4.37,Contractor,FARE-128234,Jul 2025,Quantity outlier
+Arequipa,2025-07-10,EL-1063,Wall Socket Double,87,4.75,Retail,FARE-128301,Jul 2025,Quantity outlier
+Arequipa,2025-07-12,EL-1063,Wall Socket Double,77,4.75,Retail,FARE-128420,Jul 2025,Quantity outlier
+Arequipa,2025-07-14,EL-1063,Wall Socket Double,77,4.75,Retail,FARE-128486,Jul 2025,Quantity outlier
+Arequipa,2025-07-15,EL-1063,Wall Socket Double,77,4.37,Contractor,FARE-128549,Jul 2025,Quantity outlier
+Arequipa,2025-07-17,EL-1063,Wall Socket Double,89,4.75,Retail,FARE-128679,Jul 2025,Quantity outlier
+Arequipa,2025-07-18,EL-1063,Wall Socket Double,88,4.75,Retail,FARE-128742,Jul 2025,Quantity outlier
+Arequipa,2025-07-18,PT-1049,Random Orbit Sander,100,193.22,Retail,FARE-128790,Jul 2025,Quantity outlier
+Arequipa,2025-07-19,EL-1063,Wall Socket Double,84,4.75,Retail,FARE-128809,Jul 2025,Quantity outlier
+Arequipa,2025-07-22,EL-1063,Wall Socket Double,84,4.37,Contractor,FARE-128929,Jul 2025,Quantity outlier
+Arequipa,2025-07-24,EL-1063,Wall Socket Double,90,4.37,Contractor,FARE-129049,Jul 2025,Quantity outlier
+Arequipa,2025-07-25,EL-1063,Wall Socket Double,79,4.37,Contractor,FARE-129116,Jul 2025,Quantity outlier
+Arequipa,2025-07-28,EL-1063,Wall Socket Double,83,4.75,Retail,FARE-129244,Jul 2025,Quantity outlier
+Arequipa,2025-07-29,EL-1091,Conduit PVC 3/4in,100,3.28,Retail,FARE-129309,Jul 2025,Quantity outlier
+Arequipa,2025-08-20,SF-1035,Hearing Protectors,2300,,Contractor,FARE-130453,Ago 2025,Quantity outlier
+Arequipa,2025-09-04,FA-1049,Nails 2in 1kg,400,6.56,Contractor,FARE-131205,Sep 2025,Quantity outlier
+Arequipa,2025-10-02,PC-1007,Latex Paint White 1gal,300,7.08,Contractor,FARE-132656,Oct 2025,Quantity outlier
+Arequipa,2025-11-08,SF-1035,Hearing Protectors,2400,11.52,Retail,FARE-134547,Nov 2025,Quantity outlier
+Arequipa,2025-11-26,EL-1014,Copper Wire 4mm 100m,100,7.82,Contractor,FARE-135335,Nov 2025,Quantity outlier
+Arequipa,2025-12-11,PC-1049,Brush Set 3pc,300,9.7,Retail,FARE-136125,Dic 2025,Quantity outlier
+Trujillo,2024-01-05,TRJ-OLD-009,Distribution Board 8W,6,29.67,Retail,FTRU-180314,JAN24,Unknown SKU
+Trujillo,2024-01-06,TRJ-OLD-021,First Aid Kit,1,3.28,Contractor,FTRU-180406,JAN24,Unknown SKU
+Trujillo,2024-01-08,TRJ-OLD-014,Nails 2in 1kg,7,6.79,Retail,FTRU-180421,JAN24,Unknown SKU
+Trujillo,2024-01-10,TRJ-OLD-020,Tape Measure 5m,3,28.21,Retail,FTRU-180525,JAN24,Unknown SKU
+Trujillo,2024-01-13,TRJ-OLD-025,Tape Measure 5m,4,28.21,Retail,FTRU-180690,JAN24,Unknown SKU
+Trujillo,2024-01-15,TRJ-OLD-006,Spirit Level 24in,2,18.74,Contractor,FTRU-180737,JAN24,Unknown SKU
+Trujillo,2024-01-20,TRJ-OLD-039,Work Gloves Leather,2,19.19,Retail,FTRU-181007,JAN24,Unknown SKU
+Trujillo,2024-02-07,TRJ-OLD-011,Wood Screws 1.5in 100pc,1,1.04,Retail,FTRU-181719,FEB24,Unknown SKU
+Trujillo,2024-02-07,TRJ-OLD-012,Sprinkler Rotary,1,6.09,Retail,FTRU-181726,FEB24,Unknown SKU
+Trujillo,2024-02-12,TRJ-OLD-015,Pipe Wrench 14in,2,13.96,Retail,FTRU-181934,FEB24,Unknown SKU
+Trujillo,2024-02-14,TRJ-OLD-015,Teflon Tape,2,8.49,Contractor,FTRU-182045,FEB24,Unknown SKU
+Trujillo,2024-02-14,TRJ-OLD-020,Hearing Protectors,7,10.97,Retail,FTRU-182053,FEB24,Unknown SKU
+Trujillo,2024-02-19,TRJ-OLD-011,Fire Extinguisher 6kg,3,2.46,Retail,FTRU-182250,FEB24,Unknown SKU
+Trujillo,2024-02-21,TRJ-OLD-035,Brush Set 3pc,1,9.24,Retail,FTRU-182324,FEB24,Unknown SKU
+Trujillo,2024-03-02,TRJ-OLD-018,Adjustable Wrench 10in,1,29.68,Retail,FTRU-182743,MAR24,Unknown SKU
+Trujillo,2024-03-05,TRJ-OLD-012,Distribution Board 8W,1,27.3,Contractor,FTRU-182828,MAR24,Unknown SKU
+Trujillo,2024-03-07,TRJ-OLD-016,Pipe Wrench 14in,2,12.84,Contractor,FTRU-182940,MAR24,Unknown SKU
+Trujillo,2024-03-15,TRJ-OLD-017,Oscillating Multi-Tool,5,38.21,Retail,FTRU-183314,MAR24,Unknown SKU
+Trujillo,2024-03-30,TRJ-OLD-036,Brush Set 3pc,3,9.24,Retail,FTRU-183962,MAR24,Unknown SKU
+Trujillo,2024-03-30,TRJ-OLD-023,First Aid Kit,2,3.56,Retail,FTRU-183981,MAR24,Unknown SKU
+Trujillo,2024-04-09,TRJ-OLD-026,Drywall Screws 100pc,1,6.52,Contractor,FTRU-184359,APR24,Unknown SKU
+Trujillo,2024-04-16,TRJ-OLD-027,Paint Thinner 1L,2,3.31,Retail,FTRU-184685,APR24,Unknown SKU
+Trujillo,2024-04-24,TRJ-OLD-037,Safety Helmet,3,44.84,Retail,FTRU-185048,APR24,Unknown SKU
+Trujillo,2024-04-26,TRJ-OLD-028,Garden Rake,1,33.39,Contractor,FTRU-185123,APR24,Unknown SKU
+Trujillo,2024-05-02,TRJ-OLD-038,Sprinkler Rotary,1,6.09,Retail,FTRU-185369,MAY24,Unknown SKU
+Trujillo,2024-05-11,TRJ-OLD-010,Waterproofing 5gal,2,4.11,Contractor,FTRU-185771,MAY24,Unknown SKU
+Trujillo,2024-05-13,TRJ-OLD-023,Utility Knife,5,3.76,Contractor,FTRU-185812,MAY24,Unknown SKU
+Trujillo,2024-05-21,TRJ-OLD-029,Battery Charger Fast,1,73.57,Retail,FTRU-186191,MAY24,Unknown SKU
+Trujillo,2024-05-22,TRJ-OLD-039,Socket Set 40pc,3,35.73,Retail,FTRU-186220,MAY24,Unknown SKU
+Trujillo,2024-05-28,TRJ-OLD-035,Brush Set 3pc,1,9.24,Retail,FTRU-186480,MAY24,Unknown SKU
+Trujillo,2024-05-30,TRJ-OLD-005,Brush Set 3pc,1,9.24,Retail,FTRU-186579,MAY24,Unknown SKU
+Trujillo,2024-06-01,TRJ-OLD-025,Masking Tape 2in,3,5.86,Retail,FTRU-186689,JUN24,Unknown SKU
+Trujillo,2024-06-13,TRJ-OLD-037,Angle Grinder 4.5in,3,130.37,Contractor,FTRU-187237,JUN24,Unknown SKU
+Trujillo,2024-06-25,TRJ-OLD-016,PVC Tee 1/2in,1,0.9,Retail,FTRU-187787,JUN24,Unknown SKU
+Trujillo,2024-06-27,TRJ-OLD-009,Wall Socket Double,4,4.52,Retail,FTRU-187856,JUN24,Unknown SKU
+Trujillo,2024-06-29,TRJ-OLD-030,Wood Screws 1.5in 100pc,2,1.04,Retail,FTRU-187955,JUN24,Unknown SKU
+Trujillo,2024-07-02,TRJ-OLD-021,First Aid Kit,1,3.28,Contractor,FTRU-188100,JUL24,Unknown SKU
+Trujillo,2024-07-09,TRJ-OLD-038,LED Panel 60x60,3,6.19,Contractor,FTRU-188361,JUL24,Unknown SKU
+Trujillo,2024-07-09,TRJ-OLD-033,Ball Valve 1/2in,1,45.58,Retail,FTRU-188396,JUL24,Unknown SKU
+Trujillo,2024-07-15,TRJ-OLD-018,Garden Rake,1,36.29,Retail,FTRU-188635,JUL24,Unknown SKU
+Trujillo,2024-07-31,TRJ-OLD-036,Wall Switch Single,1,81.11,Retail,FTRU-189327,JUL24,Unknown SKU
+Trujillo,2024-08-02,TRJ-OLD-018,Wall Switch Single,3,81.11,Retail,FTRU-189437,AUG24,Unknown SKU
+Trujillo,2024-08-08,TRJ-OLD-003,Pipe Wrench 14in,1,,Retail,FTRU-189734,AUG24,Unknown SKU
+Trujillo,2024-08-15,TRJ-OLD-038,LED Bulb 12W,2,6.71,Contractor,FTRU-190039,AUG24,Unknown SKU
+Trujillo,2024-08-22,TRJ-OLD-008,Paint Thinner 1L,1,3.05,Contractor,FTRU-190397,AUG24,Unknown SKU
+Trujillo,2024-08-29,TRJ-OLD-032,Safety Glasses,1,14.63,Retail,FTRU-190732,AUG24,Unknown SKU
+Trujillo,2024-09-18,TRJ-OLD-011,Work Gloves Leather,1,19.19,Retail,FTRU-191614,SEP24,Unknown SKU
+Trujillo,2024-09-19,TRJ-OLD-035,Safety Glasses,1,14.63,Retail,FTRU-191668,SEP24,Unknown SKU
+Trujillo,2024-10-03,TRJ-OLD-026,Hinges 3in Pair,3,3.36,Retail,FTRU-192263,OCT24,Unknown SKU
+Trujillo,2024-10-03,TRJ-OLD-022,Rubber Mallet,1,8.95,Retail,FTRU-192274,OCT24,Unknown SKU
+Trujillo,2024-10-03,TRJ-OLD-030,Nitrile Gloves 100pc,2,9.87,Retail,FTRU-192295,OCT24,Unknown SKU
+Trujillo,2024-10-23,TRJ-OLD-039,Wheelbarrow 90L,1,24.16,Retail,FTRU-193127,OCT24,Unknown SKU
+Trujillo,2024-11-01,TRJ-OLD-015,PVC Pipe 1in 5m,2,15.31,Contractor,FTRU-193526,NOV24,Unknown SKU
+Trujillo,2024-11-15,TRJ-OLD-032,Random Orbit Sander,1,184.02,Retail,FTRU-194144,NOV24,Unknown SKU
+Trujillo,2024-11-28,TRJ-OLD-001,Claw Hammer 16oz,1,5.8,Retail,FTRU-194689,NOV24,Unknown SKU
+Trujillo,2024-11-28,TRJ-OLD-007,Work Gloves Leather,4,17.65,Contractor,FTRU-194712,NOV24,Unknown SKU
+Trujillo,2024-12-11,TRJ-OLD-017,Motion Sensor Light,1,16.92,Retail,FTRU-195283,DEC24,Unknown SKU
+Trujillo,2025-01-06,TRJ-OLD-031,Safety Helmet,3,47.08,Retail,FTRU-196532,JAN25,Unknown SKU
+Trujillo,2025-01-08,TRJ-OLD-007,Conduit PVC 3/4in,1,3.28,Retail,FTRU-196595,JAN25,Unknown SKU
+Trujillo,2025-01-23,TRJ-OLD-014,Hacksaw Frame,1,28.46,Retail,FTRU-197279,JAN25,Unknown SKU
+Trujillo,2025-01-27,TRJ-OLD-019,Wood Screws 1.5in 100pc,1,1.09,Retail,FTRU-197410,JAN25,Unknown SKU
+Trujillo,2025-01-28,TRJ-OLD-028,Toilet Fill Valve,2,3.3,Contractor,FTRU-197494,JAN25,Unknown SKU
+Trujillo,2025-02-03,TRJ-OLD-004,Garden Rake,2,38.1,Retail,FTRU-197735,FEB25,Unknown SKU
+Trujillo,2025-02-07,TRJ-OLD-022,Wall Socket Double,6,4.37,Contractor,FTRU-197938,FEB25,Unknown SKU
+Trujillo,2025-02-07,TRJ-OLD-037,Paint Roller 9in,1,7.65,Retail,FTRU-197962,FEB25,Unknown SKU
+Trujillo,2025-02-10,TRJ-OLD-035,Wheelbarrow 90L,1,23.34,Contractor,FTRU-198053,FEB25,Unknown SKU
+Trujillo,2025-02-11,TRJ-OLD-029,Distribution Board 8W,3,31.15,Retail,FTRU-198093,FEB25,Unknown SKU
+Trujillo,2025-02-20,TRJ-OLD-013,Wood Varnish 1L,3,80.58,Retail,FTRU-198534,FEB25,Unknown SKU
+Trujillo,2025-02-21,TRJ-OLD-039,Paint Thinner 1L,3,3.48,Retail,FTRU-198589,FEB25,Unknown SKU
+Trujillo,2025-03-01,TRJ-OLD-009,Planter Pot Large,3,100.1,Retail,FTRU-198936,MAR25,Unknown SKU
+Trujillo,2025-03-06,TRJ-OLD-007,Wood Screws 1.5in 100pc,1,1.09,Retail,FTRU-199132,MAR25,Unknown SKU
+Trujillo,2025-03-11,TRJ-OLD-004,Circuit Breaker 20A,2,1.73,Retail,FTRU-199316,MAR25,Unknown SKU
+Trujillo,2025-03-11,TRJ-OLD-016,Motion Sensor Light,1,17.77,Retail,FTRU-199325,MAR25,Unknown SKU
+Trujillo,2025-03-17,TRJ-OLD-031,Ball Valve 1/2in,1,47.86,Retail,FTRU-199616,MAR25,Unknown SKU
+Trujillo,2025-03-19,TRJ-OLD-015,LED Bulb 12W,5,7.65,Retail,FTRU-199685,MAR25,Unknown SKU
+Trujillo,2025-04-09,TRJ-OLD-011,LED Panel 60x60,1,7.07,Retail,FTRU-200609,APR25,Unknown SKU
+Trujillo,2025-04-14,TRJ-OLD-010,Electrical Tape,2,2.35,Retail,FTRU-200823,APR25,Unknown SKU
+Trujillo,2025-04-29,TRJ-OLD-008,Wall Plugs 100pc,2,15.57,Retail,FTRU-201528,APR25,Unknown SKU
+Trujillo,2025-05-02,TRJ-OLD-018,Junction Box,1,3.64,Retail,FTRU-201674,MAY25,Unknown SKU
+Trujillo,2025-05-10,TRJ-OLD-018,Wall Switch Single,1,85.17,Retail,FTRU-202037,MAY25,Unknown SKU
+Trujillo,2025-05-12,TRJ-OLD-039,Pliers Combo 3pc,1,38.67,Contractor,FTRU-202099,MAY25,Unknown SKU
+Trujillo,2025-05-13,TRJ-OLD-036,LED Bulb 9W,1,2.96,Retail,FTRU-202135,MAY25,Unknown SKU
+Trujillo,2025-05-13,TRJ-OLD-020,Tape Measure 5m,1,27.25,Contractor,FTRU-202154,MAY25,Unknown SKU
+Trujillo,2025-05-20,TRJ-OLD-002,Enamel Paint 1gal,14,3.79,Contractor,FTRU-202476,MAY25,Unknown SKU
+Trujillo,2025-05-22,TRJ-OLD-030,Distribution Board 8W,2,28.66,Contractor,FTRU-202568,MAY25,Unknown SKU
+Trujillo,2025-05-28,TRJ-OLD-015,Garden Rake,1,38.1,Retail,FTRU-202844,MAY25,Unknown SKU
+Trujillo,2025-05-30,TRJ-OLD-038,Wood Screws 1.5in 100pc,3,1.0,Contractor,FTRU-202944,MAY25,Unknown SKU
+Trujillo,2025-05-31,TRJ-OLD-005,Circuit Breaker 32A,5,9.84,Contractor,FTRU-202990,MAY25,Unknown SKU
+Trujillo,2025-05-31,TRJ-OLD-037,Concrete Anchors 50pc,2,7.19,Contractor,FTRU-203002,MAY25,Unknown SKU
+Trujillo,2025-05-31,TRJ-OLD-001,Screwdriver Set 6pc,1,28.57,Retail,FTRU-203011,MAY25,Unknown SKU
+Trujillo,2025-05-31,TRJ-OLD-030,Safety Helmet,3,47.08,Retail,FTRU-203038,MAY25,Unknown SKU
+Trujillo,2025-06-07,TRJ-OLD-031,Hex Key Set,3,31.61,Retail,FTRU-203328,JUN25,Unknown SKU
+Trujillo,2025-06-24,TRJ-OLD-017,Wall Switch Single,5,85.17,Retail,FTRU-204028,JUN25,Unknown SKU
+Trujillo,2025-06-25,TRJ-OLD-010,Sprinkler Rotary,-1,6.39,Retail,NC-TRU-203532,JUN25,Unknown SKU
+Trujillo,2025-06-28,TRJ-OLD-014,LED Bulb 12W,4,7.65,Retail,FTRU-204224,JUN25,Unknown SKU
+Trujillo,2025-07-01,TRJ-OLD-037,Oscillating Multi-Tool,4,40.12,Retail,FTRU-204375,JUL25,Unknown SKU
+Trujillo,2025-07-09,TRJ-OLD-022,Socket Set 40pc,10,34.52,Contractor,FTRU-204735,JUL25,Unknown SKU
+Trujillo,2025-07-24,TRJ-OLD-018,Wall Plugs 100pc,1,14.33,Contractor,FTRU-205427,JUL25,Unknown SKU
+Trujillo,2025-07-24,TRJ-OLD-005,Wood Varnish 1L,1,80.58,Retail,FTRU-205444,JUL25,Unknown SKU
+Trujillo,2025-07-30,TRJ-OLD-012,First Aid Kit,2,3.74,Retail,FTRU-205734,JUL25,Unknown SKU
+Trujillo,2025-08-01,TRJ-OLD-017,Spirit Level 24in,4,19.68,Contractor,FTRU-205820,AUG25,Unknown SKU
+Trujillo,2025-08-05,TRJ-OLD-015,Sprinkler Rotary,1,6.39,Retail,FTRU-205963,AUG25,Unknown SKU
+Trujillo,2025-08-14,TRJ-OLD-019,Jigsaw Variable Speed,1,133.66,Retail,FTRU-206404,AUG25,Unknown SKU
+Trujillo,2025-08-16,TRJ-OLD-025,Chisel Set 4pc,2,20.81,Retail,FTRU-206493,AUG25,Unknown SKU
+Trujillo,2025-08-20,TRJ-OLD-021,Brush Set 3pc,3,9.7,Retail,FTRU-206672,AUG25,Unknown SKU
+Trujillo,2025-08-28,TRJ-OLD-005,Utility Knife,2,4.29,Retail,FTRU-207033,AUG25,Unknown SKU
+Trujillo,2025-08-29,TRJ-OLD-007,Junction Box,1,3.35,Contractor,FTRU-207068,AUG25,Unknown SKU
+Trujillo,2025-08-29,TRJ-OLD-038,Hex Bolts M10 25pc,1,10.73,Retail,FTRU-207072,AUG25,Unknown SKU
+Trujillo,2025-09-03,TRJ-OLD-034,Rotary Hammer SDS,1,57.96,Retail,FTRU-207298,SEP25,Unknown SKU
+Trujillo,2025-09-15,TRJ-OLD-010,Hearing Protectors,7,10.6,Contractor,FTRU-207812,SEP25,Unknown SKU
+Trujillo,2025-09-19,TRJ-OLD-036,Sprinkler Rotary,1,6.39,Retail,FTRU-207990,SEP25,Unknown SKU
+Trujillo,2025-10-01,TRJ-OLD-016,Angle Grinder 4.5in,1,148.8,Retail,FTRU-208505,OCT25,Unknown SKU
+Trujillo,2025-10-13,TRJ-OLD-028,Ball Valve 1/2in,2,47.86,Retail,FTRU-209000,OCT25,Unknown SKU
+Trujillo,2025-10-22,TRJ-OLD-005,Wall Putty 25kg,1,103.29,Contractor,FTRU-209382,OCT25,Unknown SKU
+Trujillo,2025-11-05,TRJ-OLD-021,PVC Pipe 1/2in 5m,1,4.62,Retail,FTRU-210010,NOV25,Unknown SKU
+Trujillo,2025-11-11,TRJ-OLD-033,Enamel Paint 1gal,4,3.79,Contractor,FTRU-210257,NOV25,Unknown SKU
+Trujillo,2025-11-20,TRJ-OLD-017,Water Pump 0.5HP,1,2.76,Retail,FTRU-210675,NOV25,Unknown SKU
+Trujillo,2025-11-24,TRJ-OLD-016,Pipe Wrench 14in,2,14.66,Retail,FTRU-210801,NOV25,Unknown SKU
+Trujillo,2025-12-22,TRJ-OLD-032,Chisel Set 4pc,3,19.15,Contractor,FTRU-212017,DEC25,Unknown SKU
+Trujillo,2025-12-25,TRJ-OLD-008,Washers M10 100pc,2,3.05,Contractor,FTRU-212158,DEC25,Unknown SKU
+Trujillo,2025-12-25,TRJ-OLD-008,Enamel Paint 1gal,7,4.12,Retail,FTRU-212173,DEC25,Unknown SKU
+Trujillo,2025-12-29,TRJ-OLD-010,Concrete Anchors 50pc,3,7.81,Retail,FTRU-212305,DEC25,Unknown SKU
+Trujillo,2024-01-06,PC-1021,Enamel Paint 1gal,700,3.92,Retail,FTRU-180384,JAN24,Quantity outlier
+Trujillo,2024-02-06,HT-1077,Chisel Set 4pc,100,18.23,Contractor,FTRU-181680,FEB24,Quantity outlier
+Trujillo,2024-03-08,EL-1028,Circuit Breaker 32A,200,9.37,Contractor,FTRU-182964,MAR24,Quantity outlier
+Trujillo,2024-03-25,PL-1035,Ball Valve 1/2in,100,45.58,Retail,FTRU-183720,MAR24,Quantity outlier
+Trujillo,2024-04-06,GD-1042,Garden Rake,200,36.29,Retail,FTRU-184262,APR24,Quantity outlier
+Trujillo,2024-05-07,PC-1021,Enamel Paint 1gal,1800,3.92,Retail,FTRU-185568,MAY24,Quantity outlier
+Trujillo,2024-05-20,EL-1091,Conduit PVC 3/4in,100,3.12,Retail,FTRU-186102,MAY24,Quantity outlier
+Trujillo,2024-05-31,PL-1035,Ball Valve 1/2in,200,41.93,Contractor,FTRU-186642,MAY24,Quantity outlier
+Trujillo,2024-06-04,EL-1063,Wall Socket Double,100,4.52,Retail,FTRU-186771,JUN24,Quantity outlier
+Trujillo,2024-06-22,EL-1084,Junction Box,100,3.47,Retail,FTRU-187643,JUN24,Quantity outlier
+Trujillo,2024-07-02,EL-1042,LED Bulb 12W,500,7.29,Retail,FTRU-188054,JUL24,Quantity outlier
+Trujillo,2024-07-30,HT-1098,Rubber Mallet,400,8.95,Retail,FTRU-189301,JUL24,Quantity outlier
+Trujillo,2024-08-13,EL-1028,Circuit Breaker 32A,400,10.19,Retail,FTRU-189927,AUG24,Quantity outlier
+Trujillo,2024-08-20,HT-1042,Utility Knife,300,4.09,Retail,FTRU-190277,AUG24,Quantity outlier
+Trujillo,2024-09-05,FA-1028,Hex Bolts M10 25pc,300,10.22,Retail,FTRU-191013,SEP24,Quantity outlier
+Trujillo,2024-09-09,FA-1042,Washers M10 100pc,100,3.16,Retail,FTRU-191166,SEP24,Quantity outlier
+Trujillo,2024-09-14,FA-1028,Hex Bolts M10 25pc,200,10.22,Retail,FTRU-191425,SEP24,Quantity outlier
+Trujillo,2024-09-23,FA-1014,Drywall Screws 100pc,100,7.09,Retail,FTRU-191788,SEP24,Quantity outlier
+Trujillo,2024-10-08,FA-1028,Hex Bolts M10 25pc,100,10.22,Retail,FTRU-192457,OCT24,Quantity outlier
+Trujillo,2024-10-17,FA-1077,Wall Plugs 100pc,200,14.83,Retail,FTRU-192867,OCT24,Quantity outlier
+Trujillo,2024-11-29,PC-1021,Enamel Paint 1gal,1200,3.92,Retail,FTRU-194749,NOV24,Quantity outlier
+Trujillo,2024-12-10,HT-1014,Screwdriver Set 6pc,100,27.21,Retail,FTRU-195243,DEC24,Quantity outlier
+Trujillo,2024-12-17,FA-1014,Drywall Screws 100pc,200,,Retail,FTRU-195572,DEC24,Quantity outlier
+Trujillo,2024-12-27,FA-1049,Nails 2in 1kg,400,6.79,Retail,FTRU-196083,DEC24,Quantity outlier
+Trujillo,2025-01-10,PL-1007,PVC Pipe 1/2in 5m,100,4.62,Retail,FTRU-196721,JAN25,Quantity outlier
+Trujillo,2025-01-20,HT-1049,Hex Key Set,100,31.61,Retail,FTRU-197116,JAN25,Quantity outlier
+Trujillo,2025-01-27,PL-1042,Ball Valve 1in,300,10.59,Retail,FTRU-197437,JAN25,Quantity outlier
+Trujillo,2025-02-06,PC-1049,Brush Set 3pc,300,9.7,Retail,FTRU-197912,FEB25,Quantity outlier
+Trujillo,2025-03-21,PC-1007,Latex Paint White 1gal,100,7.7,Retail,FTRU-199809,MAR25,Quantity outlier
+Trujillo,2025-05-26,PL-1049,Teflon Tape,300,9.69,Retail,FTRU-202755,MAY25,Quantity outlier
+Trujillo,2025-05-27,EL-1035,LED Bulb 9W,100,2.72,Contractor,FTRU-202774,MAY25,Quantity outlier
+Trujillo,2025-05-28,PC-1007,Latex Paint White 1gal,400,7.08,Contractor,FTRU-202852,MAY25,Quantity outlier
+Trujillo,2025-05-29,SF-1007,Safety Helmet,100,43.32,Contractor,FTRU-202924,MAY25,Quantity outlier
+Trujillo,2025-06-24,PC-1021,Enamel Paint 1gal,900,4.12,Retail,FTRU-204051,JUN25,Quantity outlier
+Trujillo,2025-07-05,SF-1042,Dust Mask N95 10pc,100,31.68,Contractor,FTRU-204597,JUL25,Quantity outlier
+Trujillo,2025-07-21,EL-1014,Copper Wire 4mm 100m,700,8.51,Retail,FTRU-205251,JUL25,Quantity outlier
+Trujillo,2025-09-18,EL-1014,Copper Wire 4mm 100m,100,7.82,Contractor,FTRU-207918,SEP25,Quantity outlier
+Trujillo,2025-09-20,PT-1014,Angle Grinder 4.5in,200,148.8,Retail,FTRU-208061,SEP25,Quantity outlier
+Trujillo,2025-11-01,SF-1021,Work Gloves Leather,100,18.54,Contractor,FTRU-209859,NOV25,Quantity outlier
+Trujillo,2025-11-07,GD-1049,Sprinkler Rotary,200,5.88,Contractor,FTRU-210089,NOV25,Quantity outlier
+Trujillo,2025-12-25,HT-1049,Hex Key Set,300,29.08,Contractor,FTRU-212169,DEC25,Quantity outlier

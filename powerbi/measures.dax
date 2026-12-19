@@ -1,0 +1,69 @@
+// ============================================================================
+// DAX measures for the Inventory & Sales dashboard
+// Create a blank table called _Measures (Home > Enter data) and add these.
+// Table names match the CSV files in powerbi/data.
+// ============================================================================
+
+// ---------- Sales ----------
+Revenue = SUM ( fact_sales[revenue] )
+
+Gross Profit = SUM ( fact_sales[gross_profit] )
+
+Gross Margin % = DIVIDE ( [Gross Profit], [Revenue] )
+
+Units Sold = CALCULATE ( SUM ( fact_sales[qty] ), fact_sales[is_return] = FALSE () )
+
+Revenue PY = CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Revenue YoY % = DIVIDE ( [Revenue] - [Revenue PY], [Revenue PY] )
+
+Return Rate % =
+DIVIDE (
+    ABS ( CALCULATE ( [Revenue], fact_sales[is_return] = TRUE () ) ),
+    CALCULATE ( [Revenue], fact_sales[is_return] = FALSE () )
+)
+
+Revenue Rolling 3M =
+CALCULATE (
+    [Revenue],
+    DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -3, MONTH )
+)
+
+Contractor Share % =
+DIVIDE ( CALCULATE ( [Revenue], fact_sales[customer_type] = "Contractor" ), [Revenue] )
+
+// ---------- Inventory (stock count 31 Dec 2025) ----------
+Inventory Value = SUM ( fact_inventory[inventory_value] )
+
+Excess Value = SUM ( fact_inventory[excess_value] )
+
+Excess % of Inventory = DIVIDE ( [Excess Value], [Inventory Value] )
+
+Annual Holding Cost of Excess = SUM ( fact_inventory[annual_holding_cost_of_excess] )
+
+Lines to Reorder =
+CALCULATE ( COUNTROWS ( fact_inventory ), fact_inventory[status] = "Reorder now" )
+
+Suggested Order Cost = SUM ( fact_inventory[suggested_order_cost] )
+
+Revenue at Risk = SUM ( fact_inventory[revenue_at_risk] )
+
+Dead Stock Value =
+CALCULATE ( [Excess Value], fact_inventory[status] = "Dead stock" )
+
+Inventory Turnover (annual) =
+// Cost of goods sold in the last 12 months / inventory at cost
+DIVIDE (
+    CALCULATE ( SUM ( fact_sales[cost] ), dim_date[year] = 2025 ),
+    [Inventory Value]
+)
+
+// ---------- Product mix ----------
+A-Class Revenue Share % =
+DIVIDE ( CALCULATE ( [Revenue], dim_product[abc] = "A" ), [Revenue] )
+
+SKU Count = DISTINCTCOUNT ( dim_product[sku] )
+
+// ---------- Dynamic titles ----------
+Title Revenue =
+"Revenue " & FORMAT ( [Revenue], "$#,0" ) & "  ·  " & FORMAT ( [Revenue YoY %], "+0.0%;-0.0%" ) & " vs last year"

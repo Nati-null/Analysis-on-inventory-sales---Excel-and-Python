@@ -1,0 +1,33 @@
+Branch,Check,Rows Affected,Action
+All,Duplicate SKU in product master,1,Kept first occurrence
+All,Product cost/price inconsistent,0,Reported for review
+Lima,Footer or blank rows,0,Removed
+Lima,Unparseable date,0,Quarantined
+Lima,SKU with spaces or lower case,1287,Standardised
+Lima,Duplicate lines,339,Removed
+Lima,SKU not in product master,0,Quarantined for mapping
+Lima,Qty > 25x SKU median (likely typo),59,Quarantined
+Lima,Missing unit price,404,Imputed (SKU/year/customer median)
+Lima,Return lines (negative qty),270,"Kept, flagged"
+Arequipa,Footer or blank rows,0,Removed
+Arequipa,Unparseable date,0,Quarantined
+Arequipa,SKU with spaces or lower case,1136,Standardised
+Arequipa,Duplicate lines,295,Removed
+Arequipa,SKU not in product master,0,Quarantined for mapping
+Arequipa,Qty > 25x SKU median (likely typo),60,Quarantined
+Arequipa,Missing unit price,375,Imputed (SKU/year/customer median)
+Arequipa,Return lines (negative qty),218,"Kept, flagged"
+Trujillo,Footer or blank rows,24,Removed
+Trujillo,Unparseable date,0,Quarantined
+Trujillo,SKU with spaces or lower case,1020,Standardised
+Trujillo,Duplicate lines,254,Removed
+Trujillo,SKU not in product master,122,Quarantined for mapping
+Trujillo,Qty > 25x SKU median (likely typo),41,Quarantined
+Trujillo,Missing unit price,329,Imputed (SKU/year/customer median)
+Trujillo,Return lines (negative qty),174,"Kept, flagged"
+Lima,Rows read from export,43526,-
+Lima,Rows in clean dataset,43128,-
+Arequipa,Rows read from export,37709,-
+Arequipa,Rows in clean dataset,37354,-
+Trujillo,Rows read from export,32808,-
+Trujillo,Rows in clean dataset,32367,-
